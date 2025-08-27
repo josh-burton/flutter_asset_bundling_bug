@@ -1,0 +1,25 @@
+name: flutter_asset_bundling_bug
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  included_package:
+    path: ../included_package
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+dependency_overrides:
+  overridden_package:
+    path: ../overridden_package
+
+
+flutter:
+  uses-material-design: true
